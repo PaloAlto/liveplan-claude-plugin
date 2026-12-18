@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "liveplan": {
+            "type": "http",
+            "url": "https://mcp.liveplan.com/mcp"
+        }
+    }
+}

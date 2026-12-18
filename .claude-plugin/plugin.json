@@ -1,0 +1,25 @@
+{
+    "name": "liveplan",
+    "displayName": "LivePlan",
+    "version": "1.0.0",
+    "description": "Review your LivePlan business plan, analyze your financial forecast, model what-if scenarios and compare actuals to your forecast, using the LivePlan connector.",
+    "author": {
+        "name": "Palo Alto Software",
+        "url": "https://www.liveplan.com"
+    },
+    "homepage": "https://www.liveplan.com",
+    "license": "MIT",
+    "keywords": [
+        "business plan",
+        "financial forecast",
+        "cash flow",
+        "budget vs actual",
+        "scenario planning",
+        "small business"
+    ],
+    "icon": "./assets/logo.svg",
+    "documentationUrl": "https://help.liveplan.com",
+    "supportUrl": "https://help.liveplan.com",
+    "privacyPolicyUrl": "https://www.liveplan.com/policies/privacy-policy",
+    "termsOfServiceUrl": "https://www.liveplan.com/policies/terms-of-service"
+}
